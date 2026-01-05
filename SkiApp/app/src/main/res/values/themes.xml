@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Using MaterialComponents for MaterialCardView compatibility -->
+    <style name="Base.Theme.SkiApplicationFinal" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Define colors explicitly using standard Android colors or hardcoded values -->
+        <item name="colorPrimary">#006397</item> <!-- A deep blue for primary elements -->
+        <item name="colorPrimaryDark">#003147</item>
+        <item name="colorAccent">#FF4081</item> <!-- Standard accent color -->
+        <!-- Disable default action bar since we're using Toolbar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.SkiApplicationFinal" parent="Base.Theme.SkiApplicationFinal" />
+</resources>

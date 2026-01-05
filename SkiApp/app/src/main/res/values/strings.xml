@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Ski Resort App</string>
+    <string name="resort_image_desc">Resort view</string>
+    <string name="track_length_format">%1$.1f km</string>
+    <string name="lift_count_format">%1$d Lifts</string>
+    <string name="total_tracks_format">Total Tracks: %1$.1f km</string>
+    <string name="lifts_format">Lifts: %1$d</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="reset">RESET</string>
+    <string name="run_results">Run Results</string>
+    <string name="resort_label">Resort: %1$s</string>
+    <string name="track_label">Track: %1$.1f km (%2$s)</string>
+    <string name="time_label">Time: %1$s</string>
+    <string name="speed_label">Avg Speed: %1$s</string>
+    <string name="filter_title">Filter Resorts</string>
+    <string name="filter_by_country">Filter by Country</string>
+    <string name="filter_by_length">Filter by Track Length</string>
+    <string name="filter_by_lifts">Filter by Lift Count</string>
+    <string name="filter_all">All Countries</string>
+    <string name="filter_min_length">Minimum Length (km)</string>
+    <string name="filter_min_lifts">Minimum Lifts</string>
+    <string name="sort_title">Sort Resorts</string>
+    <string name="sort_name_asc">Name (A-Z)</string>
+    <string name="sort_name_desc">Name (Z-A)</string>
+    <string name="sort_length_asc">Track Length (Shortest)</string>
+    <string name="sort_length_desc">Track Length (Longest)</string>
+    <string name="sort_lifts_asc">Lifts (Fewest)</string>
+    <string name="sort_lifts_desc">Lifts (Most)</string>
+    <string name="sort_favorites_first">Favorites First</string>
+    <string name="clear_filter">Clear Filter</string>
+    <string name="apply">Apply</string>
+    <string name="cancel">Cancel</string>
+</resources>
